@@ -1,0 +1,5 @@
+{
+    "version": "2.0.7",
+    "archive": "RELEASE-2.07.zip",
+    "description": "+ [Added] Reorder <br/>+ [Improvement] Bug Fixes & Improvement <br/><br/><h4 class='text-danger' style='font-color:red'>Note:<br/>After updating to version 2.0.7, if admin panel break down, replace the vendor folder because Laravel has been updated to version 10.</h4>"
+}
